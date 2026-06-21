@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FLUSH STUDIO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <div class="cursor-glow"></div>
+  <div class="noise"></div>
+
+  <header class="navbar">
+    <div class="logo">
+      <img src="logo.jpg" alt="Flush Studio Logo" />
+      <div class="logo-text">
+        <h3>FLUSH STUDIO</h3>
+        <span>Twoje brzmienie. Twoja droga. Mój konkret.</span>
+      </div>
+    </div>
+
+    <nav>
+      <a href="#home">Start</a>
+      <a href="#cennik">Cennik</a>
+      <a href="#rezerwacja">Rezerwacja</a>
+      <a href="#kontakt">Kontakt</a>
+      <a href="#regulamin">Regulamin</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="tag">STUDIO • RAP • MIX • PROMOCJA</p>
+        <h1>FLUSH<br>STUDIO</h1>
+        <h2>Twoje brzmienie. Twoja droga. Mój konkret.</h2>
+        <p class="hero-text">
+          Pomagam artystom nagrywać, pisać teksty, ogarniać podstawy mixu,
+          tworzyć content i rozwijać swój muzyczny wizerunek.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#cennik" class="btn primary">Zobacz cennik</a>
+          <a href="#rezerwacja" class="btn secondary">Zarezerwuj termin</a>
+        </div>
+      </div>
+
+      <div class="hero-logo-card">
+        <img src="logo.jpg" alt="Flush Studio Logo" />
+        <h3>ONLINE STUDIO</h3>
+        <p>Rezerwacje codziennie</p>
+        <strong>12:00 — 23:00</strong>
+      </div>
+    </section>
+
+    <section id="cennik" class="section">
+      <div class="section-title">
+        <p>CENNIK</p>
+        <h2>Wybierz usługę</h2>
+      </div>
+
+      <div class="pricing-grid">
+        <div class="price-card highlight">
+          <h3>Lekcja muzyki</h3>
+          <p>Tłumaczę jak nagrać piosenkę, podstawy mixu, przygotowanie wokalu i workflow.</p>
+          <div class="price">40 zł / h</div>
+          <a href="#rezerwacja" class="card-btn">Rezerwuj</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Ghostwriting</h3>
+          <p>Napisanie tekstu dopasowanego do Twojego stylu, emocji i klimatu numeru.</p>
+          <div class="price">250 zł</div>
+          <a href="#zamowienie" class="card-btn">Zamów</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Stworzenie bitu</h3>
+          <p>Bit tworzony przez producenta <strong>@prodwaykie</strong>.</p>
+          <div class="price">450 zł</div>
+          <a href="#zamowienie" class="card-btn">Zamów</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Mix / Master</h3>
+          <p>Budżetowa pomoc w poprawieniu brzmienia. Do 5 ścieżek: 100 zł. Każda kolejna ścieżka: +50 zł.</p>
+          <div class="price">od 100 zł</div>
+          <a href="#zamowienie" class="card-btn">Zamów</a>
+        </div>
+
+        <div class="price-card">
+          <h3>Pomoc w promocji</h3>
+          <p>Pomagam wymyślić content i pomysł na rolkę pod Twój numer lub wizerunek.</p>
+          <div class="price">100 zł / rolka</div>
+          <a href="#zamowienie" class="card-btn">Zamów</a>
+        </div>
+
+        <div class="price-card highlight">
+          <h3>Pomoc w nagraniu piosenki</h3>
+          <p>Pomoc online podczas nagrywania, ustawienie procesu i konkretne wskazówki.</p>
+          <div class="price">100 zł / h</div>
+          <a href="#rezerwacja" class="card-btn">Rezerwuj</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="rezerwacja" class="section dark-section">
+      <div class="section-title">
+        <p>REZERWACJA</p>
+        <h2>Wybierz termin</h2>
+      </div>
+
+      <form id="bookingForm" class="form-box">
+        <label>Usługa godzinowa</label>
+        <select id="bookingService" required>
+          <option value="">Wybierz usługę</option>
+          <option value="Lekcja muzyki - 40 zł/h">Lekcja muzyki — 40 zł/h</option>
+          <option value="Pomoc w nagraniu piosenki - 100 zł/h">Pomoc w nagraniu piosenki — 100 zł/h</option>
+        </select>
+
+        <label>Data</label>
+        <input type="date" id="bookingDate" required />
+
+        <label>Godzina</label>
+        <select id="bookingTime" required>
+          <option value="">Wybierz godzinę</option>
+        </select>
+
+        <label>Instagram</label>
+        <input type="text" id="bookingInstagram" placeholder="@twoj.instagram" required />
+
+        <label>Email</label>
+        <input type="email" id="bookingEmail" placeholder="twoj@email.com" required />
+
+        <label>Discord</label>
+        <input type="text" id="bookingDiscord" placeholder="twojdiscord" required />
+
+        <button type="submit" class="btn primary full">Przejdź do płatności</button>
+
+        <p class="small-info">29.06 jest niedostępny. Płatność będzie przez Stripe.</p>
+      </form>
+    </section>
+
+    <section id="zamowienie" class="section">
+      <div class="section-title">
+        <p>ZAMÓWIENIE</p>
+        <h2>Usługi bez rezerwacji</h2>
+      </div>
+
+      <form id="orderForm" class="form-box">
+        <label>Usługa</label>
+        <select id="orderService" required>
+          <option value="">Wybierz usługę</option>
+          <option value="Ghostwriting - 250 zł">Ghostwriting — 250 zł</option>
+          <option value="Bit od @prodwaykie - 450 zł">Bit od @prodwaykie — 450 zł</option>
+          <option value="Mix/Master - od 100 zł">Mix/Master — od 100 zł</option>
+          <option value="Pomoc w promocji - 100 zł/rolka">Pomoc w promocji — 100 zł / rolka</option>
+        </select>
+
+        <label>Instagram</label>
+        <input type="text" id="orderInstagram" placeholder="@twoj.instagram" required />
+
+        <label>Email</label>
+        <input type="email" id="orderEmail" placeholder="twoj@email.com" required />
+
+        <label>Opis zamówienia</label>
+        <textarea id="orderDescription" placeholder="Napisz krótko czego potrzebujesz..." required></textarea>
+
+        <button type="submit" class="btn primary full">Przejdź do płatności</button>
+      </form>
+    </section>
+
+    <section id="kontakt" class="section">
+      <div class="section-title">
+        <p>KONTAKT</p>
+        <h2>Łap kontakt do studia</h2>
+      </div>
+
+      <div class="contact-grid">
+        <a href="https://www.instagram.com/kira.muzaa/" target="_blank" class="contact-card">
+          <span>Instagram założycielki</span>
+          <strong>@kira.muzaa</strong>
+        </a>
+
+        <a href="https://www.instagram.com/flush.studio/" target="_blank" class="contact-card">
+          <span>Instagram studia</span>
+          <strong>@flush.studio</strong>
+        </a>
+
+        <a href="https://discord.gg/d32ZCZc6rq" target="_blank" class="contact-card">
+          <span>Discord</span>
+          <strong>Dołącz do serwera</strong>
+        </a>
+
+        <a href="mailto:flush.studioo@gmail.com" class="contact-card">
+          <span>Email</span>
+          <strong>flush.studioo@gmail.com</strong>
+        </a>
+      </div>
+
+      <div class="youtube-box">
+    <h3>🎧 Preview mixu</h3>
+
+    <iframe
+        width="100%"
+        height="400"
+        src="https://www.youtube.com/embed/suhiB-o8ke4?rel=0"
+        title="Preview mixu"
+        frameborder="0"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen>
+    </iframe>
+
+</div>
+
+      <div class="rules-box">
+        <p>1. Rezerwacja lub zamówienie jest potwierdzone po opłaceniu usługi.</p>
+        <p>2. Klient ma 3 dni na rezygnację od momentu zakupu.</p>
+        <p>3. Po upływie 3 dni zwrot środków nie przysługuje.</p>
+        <p>4. Przy usługach godzinowych klient musi podać Instagram, email oraz Discord.</p>
+        <p>5. Przy usługach bez rezerwacji klient musi podać Instagram oraz email.</p>
+        <p>6. W razie problemów należy pisać na Instagram studia lub email: flush.studioo@gmail.com.</p>
+        <p>7. Mix/master jest usługą budżetową i nie jest realizowany jako profesjonalny mix studyjny.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 FLUSH STUDIO</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
